@@ -2,7 +2,9 @@
 
 * spoplatnená [Jizerská magistrála](http://www.nabezky.sk/vyber_penazi_od_bezkarov_v_jizerskych_horach)
 
-###  Rakúsko a Taliansko - [Dolomiti NordicSki Skipas](http://www.dolomitinordicski.com/index.php?id=11&L=1)
+###  Rakúsko a Taliansko
+
+#### [Dolomiti NordicSki Skipas](http://www.dolomitinordicski.com/index.php?id=11&L=1)
 
 * 12 stredísk v AU a IT
 * skipas: 1 dňový, týždenný v jednom stredisku, týždenný všade, sezónny v jednom stredisku, sezónny všade
