@@ -6,5 +6,6 @@
 
 
 * [Fínsko](http://www.visitfinland.com/article/cross-country-skiing-with-feeling/)
+
  * na prvý pohľad sa zdá že trate nie su spoplatnené
 
