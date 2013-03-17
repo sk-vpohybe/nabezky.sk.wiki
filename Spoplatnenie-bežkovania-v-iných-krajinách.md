@@ -1,4 +1,5 @@
-* [Dolomiti NordicSki](http://www.dolomitinordicski.com/index.php?id=11&L=1)
- * 4 regióny v AU a IT, jeden skipas
- * skipas: 1 dňový, týždenný v jednom regióne, týždenný všade, sezónny v jednom regióne, sezónny všade
+* [Dolomiti NordicSki Skipas](http://www.dolomitinordicski.com/index.php?id=11&L=1)
+ * 12 stredísk v AU a IT
+ * skipas: 1 dňový, týždenný v jednom stredisku, týždenný všade, sezónny v jednom stredisku, sezónny všade
  * 1 deň = 5 eur, sezóna 70 eur
+ * nie je zrejmé ako ten skipas fyzicky vyzerá a či a ako prebieha enforcement.
