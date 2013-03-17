@@ -3,3 +3,6 @@
  * skipas: 1 dňový, týždenný v jednom stredisku, týždenný všade, sezónny v jednom stredisku, sezónny všade
  * 1 deň = 5 eur, sezóna 70 eur
  * nie je zrejmé ako ten skipas fyzicky vyzerá a či a ako prebieha enforcement.
+
+* [Fínsko](http://www.visitfinland.com/article/cross-country-skiing-with-feeling/)
+ * na prvý pohľad sa zdá že trate nie su spoplatnené
