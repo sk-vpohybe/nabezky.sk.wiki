@@ -1,3 +1,7 @@
+### Česká Republika
+
+* spoplatnená [Jizerská magistrála](http://www.nabezky.sk/vyber_penazi_od_bezkarov_v_jizerskych_horach)
+
 ###  Rakúsko a Taliansko - [Dolomiti NordicSki Skipas](http://www.dolomitinordicski.com/index.php?id=11&L=1)
 
 * 12 stredísk v AU a IT
@@ -7,4 +11,3 @@
 
 ### [Fínsko](http://www.visitfinland.com/article/cross-country-skiing-with-feeling/)
  * na prvý pohľad sa zdá že trate nie su spoplatnené
-
