@@ -24,7 +24,7 @@ Po troch sezónach je dojem z topánok skôr negatívny. Na kratšie výlety sú
 - vyberateľná vložka topánky sa po prevlhnutí v topánke hýbe - skúšal som pohybu zamedziť obojstrannou lepiacou páskou, ale keďže pri sušení vložky vyberám, páska sa rýchlo opotrebuje
 
 ## Iné postrehy
-- napriek tvrdeniu výrobcu sú podľa mňa topánky skôr slabšie zateplené, čo môže vyhovovať teplokrvným bežkárom. Mne pri teplotách pod mínus 5 stupňov ľahko premrzli chodidlá aj pri intenzívnom pohybe.
+- napriek tvrdeniu výrobcu sú podľa mňa topánky skôr slabšie zateplené, čo môže vyhovovať teplokrvným bežkárom. Mne pri teplotách pod mínus 5 stupňov dokázali premrznúť chodidlá aj pri intenzívnom pohybe.
 - topánky sú pohodlné a mäkké, z toho dôvodu ale pri skejtovaní nevedia poskytnúť príliš silnú oporu.
 
 ## Fotografie
