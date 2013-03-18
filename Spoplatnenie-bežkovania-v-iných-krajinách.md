@@ -19,3 +19,6 @@
 ### Poľsko
 
 * [Zakopane](http://www.discoverzakopane.com/crosscountryskiing.html) - zdá sa že trate nie sú spoplatené
+
+### Ukrajina
+ * nezdá sa že by mali nejaké významnejšie stredisko pre bežkárov so spoplatenými traťami
