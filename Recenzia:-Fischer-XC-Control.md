@@ -1,7 +1,7 @@
 # Recenzia topánok Fischer XC Control (model 2010)
 
-Cena: okolo 100 eur
-Zhodnotenie: Skôr neodporúčam (2 hviezdičky z 5)
+* Cena: okolo 100 eur
+* Zhodnotenie: Skôr neodporúčam (2 hviezdičky z 5)
 
 V roku 2010 som hľadal bežkárske topánky vhodné na pohyb v hlbokom snehu a aj na občasné korčuľovanie. V obchodoch popravde nebolo veľmi z čoho vyberať, stal som sa majiteľom modelu Fischer XC Control pre viazanie NNN.
 
