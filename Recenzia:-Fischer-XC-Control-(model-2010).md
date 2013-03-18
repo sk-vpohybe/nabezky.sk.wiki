@@ -25,7 +25,7 @@ Po troch sezónach je dojem z topánok skôr negatívny. Na kratšie výlety sú
 
 ## Iné postrehy
 - napriek tvrdeniu výrobcu sú podľa mňa topánky skôr slabšie zateplené, čo môže vyhovovať teplokrvným bežkárom. Mne pri teplotách pod mínus 5 stupňov dokázali premrznúť chodidlá aj pri intenzívnom pohybe.
-- topánky sú pohodlné a mäkké, z toho dôvodu ale pri skejtovaní nevedia poskytnúť príliš silnú oporu.
+- topánky sú pohodlné a mäkké, z tohto dôvodu ale pri skejtovaní nevedia poskytnúť príliš silnú oporu.
 
 ## Fotografie
 
