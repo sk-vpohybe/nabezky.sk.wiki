@@ -11,7 +11,7 @@
 * 1 deň = 5 eur, sezóna 70 eur
 * nie je zrejmé ako ten skipas fyzicky vyzerá a či a ako prebieha enforcement
 
-[Supernordic Skipass](http://www.supernordicskipass.it/?AspxAutoDetectCookieSupport=1)
+#### [Supernordic Skipass](http://www.supernordicskipass.it/?AspxAutoDetectCookieSupport=1)
 
 ### [Fínsko](http://www.visitfinland.com/article/cross-country-skiing-with-feeling/)
  * na prvý pohľad sa zdá že trate nie su spoplatnené
