@@ -22,3 +22,9 @@
 
 ### Ukrajina
  * nezdá sa že by mali nejaké významnejšie stredisko pre bežkárov so spoplatenými traťami
+
+### Kanada
+ * [Gatineau Park](http://www.canadascapital.gc.ca/places-to-visit/gatineau-park/gatineau-park-cross-country-ski-passes)
+
+### USA
+ * [Minnesota Ski Pass](http://www.dnr.state.mn.us/licenses/skipass/index.html)
