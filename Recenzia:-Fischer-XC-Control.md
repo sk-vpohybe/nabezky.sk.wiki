@@ -31,3 +31,5 @@ Po troch sezónach je dojem z topánok skôr negatívny. Na kratšie výlety sú
 
 * [Nová topánka](http://petervojtek.eu/share/2013-03-recenzia/01.jpg)
 * [Topánka po troch rokoch vyzerá na prvý pohľad celkom dobre](http://petervojtek.eu/share/2013-03-recenzia/02.JPG)
+* [Podrážka po troch vyzerá zachovalo](http://petervojtek.eu/share/2013-03-recenzia/03.JPG)
+* [Trhajúci sa plast](http://petervojtek.eu/share/2013-03-recenzia/04.JPG)
