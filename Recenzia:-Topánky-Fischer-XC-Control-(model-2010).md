@@ -1,5 +1,6 @@
 # Recenzia topánok Fischer XC Control (model 2010)
 
+* tagy: topánky
 * Cena: okolo 100 eur
 * Zhodnotenie: Skôr neodporúčam (2 hviezdičky z 5)
 
