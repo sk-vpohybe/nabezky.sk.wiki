@@ -13,3 +13,7 @@
 
 ### [Fínsko](http://www.visitfinland.com/article/cross-country-skiing-with-feeling/)
  * na prvý pohľad sa zdá že trate nie su spoplatnené
+
+### Poľsko
+
+* [Zakopane](http://www.discoverzakopane.com/crosscountryskiing.html) - zdá sa že trate nie sú spoplatené
