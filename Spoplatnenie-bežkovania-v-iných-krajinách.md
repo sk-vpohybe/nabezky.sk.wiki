@@ -28,4 +28,4 @@
 
 ### USA
  * [Minnesota Ski Pass](http://www.dnr.state.mn.us/licenses/skipass/index.html)
- * [Bridger Ski Foundation] = Montana](http://www.bridgerskifoundation.org/)
+ * [Bridger Ski Foundation - Montana](http://www.bridgerskifoundation.org/)
