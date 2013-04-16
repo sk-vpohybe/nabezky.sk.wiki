@@ -22,6 +22,14 @@
 ### [Fínsko](http://www.visitfinland.com/article/cross-country-skiing-with-feeling/)
  * na prvý pohľad sa zdá že trate nie su spoplatnené
 
+### [Francúzsko]
+
+#### [Chamonix](http://www.chamonix.com/cross-country-skiing,29,en.html)
+
+* 8,50 E/deň, 160 E/sezóna
+* asi 30km upravených tratí
+* enforcement: po tratiach chodí pravidelne "patrola"
+
 ### Poľsko
 
 * [Zakopane](http://www.discoverzakopane.com/crosscountryskiing.html) - zdá sa že trate nie sú spoplatené
