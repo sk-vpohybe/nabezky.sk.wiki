@@ -33,5 +33,10 @@
  * [Gatineau Park](http://www.canadascapital.gc.ca/places-to-visit/gatineau-park/gatineau-park-cross-country-ski-passes)
 
 ### USA
- * [Minnesota Ski Pass](http://www.dnr.state.mn.us/licenses/skipass/index.html)
- * [Bridger Ski Foundation - Montana](http://www.bridgerskifoundation.org/)
+
+#### [Minnesota Ski Pass](http://www.dnr.state.mn.us/licenses/skipass/index.html)
+
+* stovky km tratí, desiatky stredísk
+* 6 USD/deň, 20 USD/sezóna
+
+#### [Bridger Ski Foundation - Montana](http://www.bridgerskifoundation.org/)
