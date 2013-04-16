@@ -22,7 +22,7 @@
 ### [Fínsko](http://www.visitfinland.com/article/cross-country-skiing-with-feeling/)
  * na prvý pohľad sa zdá že trate nie su spoplatnené
 
-### [Francúzsko]
+### Francúzsko
 
 #### [Chamonix](http://www.chamonix.com/cross-country-skiing,29,en.html)
 
