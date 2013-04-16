@@ -13,6 +13,12 @@
 
 #### [Supernordic Skipass](http://www.supernordicskipass.it/?AspxAutoDetectCookieSupport=1)
 
+#### [Mühlviertel – Bad Leonfelden](http://www.sternstein.at/en/winter/cross-country-skiing.html)
+
+* severné Rakúsko
+* upraveńé traťe: 10+8+6 km
+* 3E/deň, 30E/sezóna
+
 ### [Fínsko](http://www.visitfinland.com/article/cross-country-skiing-with-feeling/)
  * na prvý pohľad sa zdá že trate nie su spoplatnené
 
