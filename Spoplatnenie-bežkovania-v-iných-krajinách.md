@@ -19,6 +19,11 @@
 * upraveńé traťe: 10+8+6 km
 * 3E/deň, 30E/sezóna
 
+#### [Kitzbuehel](http://www.kitzbuehel.com/en/sports_leisure/winter/cross-country_skiing)
+
+* 60 km upravených tratí
+* zdarma
+
 ### [Fínsko](http://www.visitfinland.com/article/cross-country-skiing-with-feeling/)
  * na prvý pohľad sa zdá že trate nie su spoplatnené
 
