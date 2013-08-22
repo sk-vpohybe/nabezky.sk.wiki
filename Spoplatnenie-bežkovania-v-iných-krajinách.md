@@ -1,3 +1,5 @@
+nove zaznamy pridavat sem: http://www.nabezky.sk/node/2842
+
 ### Česká Republika
 
 * spoplatnená [Jizerská magistrála](http://www.nabezky.sk/vyber_penazi_od_bezkarov_v_jizerskych_horach)
