@@ -1,6 +1,7 @@
 Nizsie je uvedeny zoznam regionov a ich cisla pre potreby cislovania tras vkladanych do databazy nabezky.sk. Kazdy region je zlinkovany na stranku so zoznamom existujucich tras kde je mozne zistit ktore cisla tras su uz pouzite.
 
 1	[Bachureň](bachuren)
+
 2	[Beskydské predhorie](beskydske_predhorie)
 3	[Biele Karpaty](biele_karpaty)
 4	[Bodvianska pahorkatina](bodvianska_pahorkatina)
